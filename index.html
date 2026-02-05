@@ -1,0 +1,120 @@
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #f0f4f7, #dce4eb);
+    text-align: center;
+    padding: 50px 20px;
+}
+
+#container {
+    background: #fff;
+    max-width: 600px;
+    margin: auto;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+h2 {
+    color: #2c3e50;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+#ad-banner {
+    margin: 25px 0;
+}
+
+#ad-banner img {
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+#timer {
+    font-size: 20px;
+    color: #e74c3c;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#go-btn {
+    display: none;
+    padding: 15px 40px;
+    font-size: 18px;
+    background: #3498db;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#go-btn:hover {
+    background: #2980b9;
+}
+
+#progress-bar {
+    width: 100%;
+    height: 12px;
+    background: #ddd;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+#progress {
+    width: 0%;
+    height: 100%;
+    background: #3498db;
+    border-radius: 10px;
+}
+</style>
+
+<div id="container"><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBb4LEGhO_Zuijg-VA3AJdHh1f1yBlyBCApp1vlJ1oVBvhsCgnoD5_6cgwBJTGKGBl9CJq0BOP18sMsnPoeOf6DDw4L8Vftnz_oyKypnqE0XDeA2J19t6SrnV9h7cVv0fFeUCnux3yy5fxw-3LuwgBIXOqXwagN0slA9Y8NLRrvUGKxbqPecfzRRN5oDxc/s1536/ChatGPT%20Image%20Nov%2017,%202025,%2009_49_07%20AM.png" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="1536" data-original-width="1024" height="437" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBb4LEGhO_Zuijg-VA3AJdHh1f1yBlyBCApp1vlJ1oVBvhsCgnoD5_6cgwBJTGKGBl9CJq0BOP18sMsnPoeOf6DDw4L8Vftnz_oyKypnqE0XDeA2J19t6SrnV9h7cVv0fFeUCnux3yy5fxw-3LuwgBIXOqXwagN0slA9Y8NLRrvUGKxbqPecfzRRN5oDxc/w440-h437/ChatGPT%20Image%20Nov%2017,%202025,%2009_49_07%20AM.png" width="440" /></a></div><div class="separator" style="clear: both; text-align: center;"><li data-end="272" data-start="217"><p data-end="272" data-start="219"><strong data-end="272" data-start="219">Unlock Rewards – Claim Your Amazon Gift Card Now!</strong></p></li></div><div class="separator" style="clear: both; text-align: center;"></div><h2 style="text-align: center;">أهلاً بك! تحقق من الإعلان قبل المتابعة</h2>
+
+    <div id="timer" style="text-align: center;">انتظر قليلاً وسيظهر زر المتابعة</div>
+    <div id="progress-bar"><div id="progress"></div></div>
+
+    <button id="go-btn"><div style="text-align: center;"><span style="background-color: transparent; text-align: left;">اضغط للمتابعة</span></div></button></div>
+
+<script type="text/javascript">
+var directLink = "http://popcash.net/world/go/497789/749641"; // الرابط النهائي
+var goBtn = document.getElementById("go-btn");
+var timerDiv = document.getElementById("timer");
+var progress = document.getElementById("progress");
+
+// Auto Scroll
+(function autoScroll() {
+    setInterval(function() {
+        window.scrollBy(0, 2);
+    }, 15);
+})();
+
+window.addEventListener("load", function() {
+    setTimeout(function() {
+        goBtn.style.display = "inline-block";
+        var counter = 1;
+        timerDiv.innerHTML = "سيتم التحويل خلال " + counter + " ثوانٍ";
+        var width = 0;
+        var interval = setInterval(function() {
+            counter--;
+            width += 33.33;
+            progress.style.width = width + "%";
+            timerDiv.innerHTML = "سيتم التحويل خلال " + counter + " ثوانٍ";
+
+            if(counter <= 0){
+                clearInterval(interval);
+                goBtn.style.display = "none";
+                window.location.href = directLink;
+            }
+        }, 0.9000);
+
+        goBtn.addEventListener("click", function() {
+            clearInterval(interval);
+            goBtn.style.display = "none";
+            window.location.href = directLink;
+        });
+    }, 0.9000); // تأخير ظهور الزر ثانية واحدة
+});
+</script>
